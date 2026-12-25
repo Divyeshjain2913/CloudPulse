@@ -10,8 +10,23 @@ import { OverviewPage } from './pages/OverviewPage';
 import { PipelineControlsPage } from './pages/PipelineControlsPage';
 import type { HealthResponse, PageId } from './types';
 
+const VALID_PAGES: PageId[] = [
+  'executive-bi',
+  'overview',
+  'business-analytics',
+  'data-explorer',
+  'data-quality',
+  'etl-monitoring',
+  'pipeline-controls',
+];
+
+function getInitialPage(): PageId {
+  const param = new URLSearchParams(window.location.search).get('page') as PageId | null;
+  return param && VALID_PAGES.includes(param) ? param : 'executive-bi';
+}
+
 export function App() {
-  const [activePage, setActivePage] = useState<PageId>('executive-bi');
+  const [activePage, setActivePage] = useState<PageId>(getInitialPage);
   const [health, setHealth] = useState<HealthResponse | null>(null);
   const [refreshKey, setRefreshKey] = useState(0);
 

@@ -95,11 +95,13 @@ CloudDataWarehouse/
 
 ## Screenshots
 
-> Add screenshots from your local run into `docs/screenshots/` and link them below:
->
-> | Executive BI (Live BigQuery) | Data Quality & ETL Monitoring |
-> |---|---|
-> | `docs/screenshots/executive-bi.png` | `docs/screenshots/data-quality.png` |
+| Warehouse Overview | Business Analytics |
+|---|---|
+| ![Warehouse Overview](docs/screenshots/overview.png) | ![Business Analytics](docs/screenshots/business-analytics.png) |
+
+| Data Quality | ETL Monitoring |
+|---|---|
+| ![Data Quality](docs/screenshots/data-quality.png) | ![ETL Monitoring](docs/screenshots/etl-monitoring.png) |
 
 ---
 
