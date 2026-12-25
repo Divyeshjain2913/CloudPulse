@@ -1,0 +1,67 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+venv/
+.venv/
+env/
+ENV/
+
+# Node / React frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables & secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*credentials*.json
+*service-account*.json
+*service_account*.json
+application_default_credentials.json
+.streamlit/secrets.toml
+
+# dbt artifacts & credentials
+dbt_project/target/
+dbt_project/dbt_packages/
+dbt_project/logs/
+dbt_project/profiles.yml
+profiles.yml
+
+# Logs & runtime generated data
+logs/*.log
+logs/*.jsonl
+*.log
+data/raw/*.csv
+data/processed/*.csv
+data/processed/*.parquet
+data/processed/warehouse.db
+data/processed/pipeline_history.jsonl
+data/rejected/*.csv
+data/reports/*.json
+
+# Testing & caches
+.pytest_cache/
+.coverage
+htmlcov/
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.tmp

@@ -1,0 +1,16 @@
+# Example dbt profiles.yml for BigQuery using Application Default Credentials (ADC).
+# Copy to ~/.dbt/profiles.yml on Windows: %USERPROFILE%\.dbt\profiles.yml
+# Do NOT store passwords, tokens, or JSON keys in this file.
+
+ecommerce_dw:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: oauth  # Uses gcloud auth application-default login (ADC)
+      project: "{{ env_var('GCP_PROJECT_ID', 'project-b20eba83-ab88-4e8b-b8e') }}"
+      dataset: "{{ env_var('DBT_BIGQUERY_DATASET', 'ecommerce_dw_analytics') }}"
+      location: "{{ env_var('GCP_LOCATION', 'asia-south1') }}"
+      threads: 4
+      timeout_seconds: 300
+      priority: interactive

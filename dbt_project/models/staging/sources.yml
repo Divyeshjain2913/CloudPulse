@@ -1,0 +1,16 @@
+version: 2
+
+sources:
+  - name: raw_ecommerce
+    database: "{{ env_var('GCP_PROJECT_ID', 'project-b20eba83-ab88-4e8b-b8e') }}"
+    schema: "{{ env_var('BIGQUERY_DATASET', 'ecommerce_dw') }}"
+    description: "Validated raw/staging e-commerce tables loaded by the Python ETL pipeline."
+    tables:
+      - name: stg_customers
+        description: "Staging table of validated customers."
+      - name: stg_products
+        description: "Staging table of validated products."
+      - name: stg_orders
+        description: "Staging table of validated orders."
+      - name: stg_order_items
+        description: "Staging table of validated order line items."
